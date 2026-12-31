@@ -13,39 +13,6 @@
 
 ---
 
-## 🐧 Software Vibe-Engineering
-
-Para ver el consumo de mi equipo sin perder espacio de trabajo, desarrollé [Resource Sidebar](https://github.com/Maxdesigna7x/resource-sidebar), un panel que puedo desplegar desde el borde del escritorio o dejar fijo. Es parte de **Randy Desktop**, mi entorno de trabajo sobre Arch Linux, GNOME y Wayland.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="linux/inicio.png"><img src="linux/inicio.png" width="100%" alt="Menú de inicio, panel centrado y barra de recursos de Randy Desktop"></a>
-      <br><b><a href="https://github.com/Maxdesigna7x/randy-desktop">Randy Desktop</a></b><br>Reuní el tema Gris Neutro, los atajos y las extensiones en un instalador para poder recuperar mi escritorio en otra máquina.
-    </td>
-    <td width="50%" valign="top">
-      <a href="linux/monitor.png"><img src="linux/monitor.png" width="100%" alt="Terminal, Mission Center Randy Lite y Resource Sidebar"></a>
-      <br><b><a href="https://github.com/Maxdesigna7x/Mission-Center-Zero">Mission Center Zero</a></b><br>La captura muestra la edición Lite junto a la terminal. Su sucesora, Zero, aprovecha el historial de la barra lateral en modo Eco.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="linux/openxplorer.png"><img src="linux/openxplorer.png" width="100%" alt="OpenXplorer con pestañas y carpetas en vista de iconos"></a>
-      <br><b><a href="https://github.com/Maxdesigna7x/OpenXplorer">OpenXplorer RANDY</a></b><br>Mi adaptación del explorador de AKolenda para Zorin OS. Mantengo esta edición y pruebo el motor Wayland en <a href="https://github.com/Maxdesigna7x/OpenXplorer-Zero">OpenXplorer Zero</a>, todavía experimental.
-    </td>
-    <td width="50%" valign="top">
-      <a href="linux/apps.png"><img src="linux/apps.png" width="100%" alt="Lector de Markdown, control de iluminación RGB y calculadora"></a>
-      <br><b>Herramientas de escritorio</b><br>Escribo y reviso Markdown con <a href="https://github.com/Maxdesigna7x/MD">MD</a>, controlo la iluminación de la RAM con <a href="https://github.com/Maxdesigna7x/Lights">Lights</a> y hago cuentas con <a href="https://github.com/Maxdesigna7x/calculadora">Calculadora</a>.
-    </td>
-  </tr>
-</table>
-
-En [Terminal Zero](https://github.com/Maxdesigna7x/Terminal-Zero), [Fotos Zero](https://github.com/Maxdesigna7x/Fotos-Zero), [Vídeo Zero](https://github.com/Maxdesigna7x/Video-Zero) y [CompressO Zero](https://github.com/Maxdesigna7x/CompressO-Zero) trabajo directamente con Wayland desde Rust. Para ver vídeos mientras trabajo, desarrollé [Pip2Pip Zero](https://github.com/Maxdesigna7x/Pip2Pip-Zero), un reproductor flotante para Chrome y YouTube.
-
-**[Ver la galería de software y los demás proyectos de Linux →](https://maxdesigna7x.github.io/Portfolio_Randy/#software)**
-
----
-
 ## 🚀 Sobre mí
 
 <img src="icon_compress.webp" align="right" width="150" alt="Randy Riverol">
@@ -72,6 +39,39 @@ Trabajo con modelos de Machine Learning y Deep Learning desde la preparación de
 - **Modelado 3D:** Blender, 3ds Max, Cinema 4D.
 - **Visualización Arquitectónica:** ArchViz, Rendering fotorrealista, V-Ray, Tours Virtuales.
 - **Game Dev:** Unity, Creación de Assets, Shaders PBR, Desarrollo Mobile.
+
+---
+
+## 🐧 Software Vibe-Engineering
+
+Para ver el consumo de mi equipo sin perder espacio de trabajo, desarrollé [Resource Sidebar](https://github.com/Maxdesigna7x/resource-sidebar), un panel que puedo desplegar desde el borde del escritorio o dejar fijo. Es parte de **Randy Desktop**, mi entorno de trabajo sobre Arch Linux, GNOME y Wayland.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="linux/inicio.webp"><img src="linux/inicio.webp" width="100%" alt="Menú de inicio, panel centrado y barra de recursos de Randy Desktop"></a>
+      <br><b><a href="https://github.com/Maxdesigna7x/randy-desktop">Randy Desktop</a></b><br>Reuní el tema Gris Neutro, los atajos y las extensiones en un instalador para poder recuperar mi escritorio en otra máquina.
+    </td>
+    <td width="50%" valign="top">
+      <a href="linux/monitor.webp"><img src="linux/monitor.webp" width="100%" alt="Terminal, Mission Center Randy Lite y Resource Sidebar"></a>
+      <br><b><a href="https://github.com/Maxdesigna7x/Mission-Center-Zero">Mission Center Zero</a></b><br>La captura muestra la edición Lite junto a la terminal. Su sucesora, Zero, aprovecha el historial de la barra lateral en modo Eco.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="linux/openxplorer.webp"><img src="linux/openxplorer.webp" width="100%" alt="OpenXplorer con pestañas y carpetas en vista de iconos"></a>
+      <br><b><a href="https://github.com/Maxdesigna7x/OpenXplorer">OpenXplorer RANDY</a></b><br>Mi adaptación del explorador de AKolenda para Zorin OS. Mantengo esta edición y pruebo el motor Wayland en <a href="https://github.com/Maxdesigna7x/OpenXplorer-Zero">OpenXplorer Zero</a>, todavía experimental.
+    </td>
+    <td width="50%" valign="top">
+      <a href="linux/apps.webp"><img src="linux/apps.webp" width="100%" alt="Lector de Markdown, control de iluminación RGB y calculadora"></a>
+      <br><b>Herramientas de escritorio</b><br>Escribo y reviso Markdown con <a href="https://github.com/Maxdesigna7x/MD">MD</a>, controlo la iluminación de la RAM con <a href="https://github.com/Maxdesigna7x/Lights">Lights</a> y hago cuentas con <a href="https://github.com/Maxdesigna7x/calculadora">Calculadora</a>.
+    </td>
+  </tr>
+</table>
+
+En [Terminal Zero](https://github.com/Maxdesigna7x/Terminal-Zero), [Fotos Zero](https://github.com/Maxdesigna7x/Fotos-Zero), [Vídeo Zero](https://github.com/Maxdesigna7x/Video-Zero) y [CompressO Zero](https://github.com/Maxdesigna7x/CompressO-Zero) trabajo directamente con Wayland desde Rust. Para ver vídeos mientras trabajo, desarrollé [Pip2Pip Zero](https://github.com/Maxdesigna7x/Pip2Pip-Zero), un reproductor flotante para Chrome y YouTube.
+
+**[Ver la galería de software y los demás proyectos de Linux →](https://maxdesigna7x.github.io/Portfolio_Randy/#software)**
 
 ---
 
